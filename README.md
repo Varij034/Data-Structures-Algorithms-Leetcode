@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/1748-sum-of-unique-elements) |
+| [2032-two-out-of-three](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2032-two-out-of-three) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1748-sum-of-unique-elements](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/1748-sum-of-unique-elements) |
+| [2032-two-out-of-three](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2032-two-out-of-three) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0389-find-the-difference) |
+| [2032-two-out-of-three](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2032-two-out-of-three) |
 ## Two Pointers
 |  |
 | ------- |
