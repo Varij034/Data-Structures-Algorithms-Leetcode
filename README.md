@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0268-missing-number) |
 | [3360-stone-removal-game](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3360-stone-removal-game) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Binary Search
 |  |
 | ------- |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0204-count-primes) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Primality Test
 |  |
 | ------- |
