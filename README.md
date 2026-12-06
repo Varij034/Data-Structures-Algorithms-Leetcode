@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2032-two-out-of-three](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2032-two-out-of-three) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Hash Table
 |  |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2032-two-out-of-three](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2032-two-out-of-three) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Sorting
 |  |
 | ------- |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0268-missing-number) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3360-stone-removal-game](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3360-stone-removal-game) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Binary Search
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1748-sum-of-unique-elements](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/1748-sum-of-unique-elements) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Divide and Conquer
 |  |
 | ------- |
