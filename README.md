@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [2390-removing-stars-from-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [3498-reverse-degree-of-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## Queue
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3360-stone-removal-game) |
+| [3498-reverse-degree-of-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## Counting Sort
