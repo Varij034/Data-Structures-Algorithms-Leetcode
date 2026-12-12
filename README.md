@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
 | [3360-stone-removal-game](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3360-stone-removal-game) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Binary Search
 |  |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## Counting Sort
 |  |
