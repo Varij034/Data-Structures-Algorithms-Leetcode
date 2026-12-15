@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
 | [3360-stone-removal-game](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3360-stone-removal-game) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Binary Search
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/0204-count-primes) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Varij034/Data-Structures-Algorithms-Leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Primality Test
 |  |
